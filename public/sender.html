@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Sender</title>
+    <link rel="stylesheet" href="/style.css" />
+  </head>
+  <body>
+    <main>
+      <h1>Sender</h1>
+      <div id="status" class="status" aria-live="polite"></div>
+
+      <section class="card">
+        <div class="row">
+          <input id="msg" type="text" placeholder="Type a message" autocomplete="off" />
+          <button id="send">Send</button>
+        </div>
+        <pre id="log" aria-live="polite"></pre>
+      </section>
+
+      <p class="muted">
+        Open <a href="/receiver.html">Receiver</a> in another tab/window to see incoming messages.
+      </p>
+    </main>
+
+    <script src="/sender.js"></script>
+  </body>
+</html>
